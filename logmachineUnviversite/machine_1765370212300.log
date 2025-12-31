@@ -1,0 +1,224 @@
+déc. 10, 2025 1:36:52 PM Machine <init>
+INFO: Machine initialized at 10.67.10.6:12346 with ThreadPool size: 10
+déc. 10, 2025 1:36:52 PM Machine <init>
+INFO: Initial resources: {C=20}
+déc. 10, 2025 1:36:52 PM Machine start
+INFO: Machine listening on port 12346 (ThreadPool with 10 threads)
+déc. 10, 2025 1:38:53 PM Machine start
+INFO: Connection accepted from 10.67.10.6:36482
+déc. 10, 2025 1:38:53 PM Machine$ClientHandler run
+INFO: Handling client 10.67.10.6:36482 on thread: pool-1-thread-1
+déc. 10, 2025 1:38:53 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=3b6caa9d, resources={A=2}}
+déc. 10, 2025 1:38:53 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 3b6caa9d from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:53 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 3b6caa9d to 10.67.10.6:36482
+déc. 10, 2025 1:38:54 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=8d2411ad, resources={A=2}}
+déc. 10, 2025 1:38:54 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 8d2411ad from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:54 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 8d2411ad to 10.67.10.6:36482
+déc. 10, 2025 1:38:55 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=5f567069, resources={A=2}}
+déc. 10, 2025 1:38:55 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 5f567069 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:55 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 5f567069 to 10.67.10.6:36482
+déc. 10, 2025 1:38:56 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=0d16f09f, resources={A=2}}
+déc. 10, 2025 1:38:56 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 0d16f09f from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:56 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 0d16f09f to 10.67.10.6:36482
+déc. 10, 2025 1:38:57 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=98e5a5f4, resources={A=2}}
+déc. 10, 2025 1:38:57 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 98e5a5f4 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:57 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 98e5a5f4 to 10.67.10.6:36482
+déc. 10, 2025 1:38:58 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=bdf65ba2, resources={A=2}}
+déc. 10, 2025 1:38:58 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction bdf65ba2 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:58 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction bdf65ba2 to 10.67.10.6:36482
+déc. 10, 2025 1:38:59 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=1df6dec3, resources={A=2}}
+déc. 10, 2025 1:38:59 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1df6dec3 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:38:59 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1df6dec3 to 10.67.10.6:36482
+déc. 10, 2025 1:39:00 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=ec47e042, resources={A=2}}
+déc. 10, 2025 1:39:00 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction ec47e042 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:00 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction ec47e042 to 10.67.10.6:36482
+déc. 10, 2025 1:39:01 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=2b3d4bdb, resources={A=2}}
+déc. 10, 2025 1:39:01 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 2b3d4bdb from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:01 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 2b3d4bdb to 10.67.10.6:36482
+déc. 10, 2025 1:39:03 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=1949292d, resources={A=2}}
+déc. 10, 2025 1:39:03 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1949292d from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:03 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1949292d to 10.67.10.6:36482
+déc. 10, 2025 1:39:04 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=0b1b8427, resources={A=2}}
+déc. 10, 2025 1:39:04 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 0b1b8427 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:04 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 0b1b8427 to 10.67.10.6:36482
+déc. 10, 2025 1:39:05 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=3678c249, resources={A=2}}
+déc. 10, 2025 1:39:05 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 3678c249 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:05 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 3678c249 to 10.67.10.6:36482
+déc. 10, 2025 1:39:06 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=f64dce96, resources={A=2}}
+déc. 10, 2025 1:39:06 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction f64dce96 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:06 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction f64dce96 to 10.67.10.6:36482
+déc. 10, 2025 1:39:07 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=ff3faf59, resources={A=2}}
+déc. 10, 2025 1:39:07 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction ff3faf59 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:07 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction ff3faf59 to 10.67.10.6:36482
+déc. 10, 2025 1:39:08 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=d727d58d, resources={A=2}}
+déc. 10, 2025 1:39:08 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction d727d58d from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:08 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction d727d58d to 10.67.10.6:36482
+déc. 10, 2025 1:39:09 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=bce4195b, resources={A=2}}
+déc. 10, 2025 1:39:09 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction bce4195b from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:09 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction bce4195b to 10.67.10.6:36482
+déc. 10, 2025 1:39:10 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=c921f77b, resources={A=2}}
+déc. 10, 2025 1:39:10 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction c921f77b from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:10 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction c921f77b to 10.67.10.6:36482
+déc. 10, 2025 1:39:11 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=9e23a6e2, resources={A=2}}
+déc. 10, 2025 1:39:11 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 9e23a6e2 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:11 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 9e23a6e2 to 10.67.10.6:36482
+déc. 10, 2025 1:39:12 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=cec2da8a, resources={A=2}}
+déc. 10, 2025 1:39:12 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction cec2da8a from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:12 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction cec2da8a to 10.67.10.6:36482
+déc. 10, 2025 1:39:13 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=20c45755, resources={A=2}}
+déc. 10, 2025 1:39:13 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 20c45755 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:13 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 20c45755 to 10.67.10.6:36482
+déc. 10, 2025 1:39:14 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=aa8ec5b8, resources={A=2}}
+déc. 10, 2025 1:39:14 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction aa8ec5b8 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:14 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction aa8ec5b8 to 10.67.10.6:36482
+déc. 10, 2025 1:39:15 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=b02b77cb, resources={A=2}}
+déc. 10, 2025 1:39:15 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction b02b77cb from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:15 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction b02b77cb to 10.67.10.6:36482
+déc. 10, 2025 1:39:16 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=d16cb27f, resources={A=2}}
+déc. 10, 2025 1:39:16 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction d16cb27f from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:16 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction d16cb27f to 10.67.10.6:36482
+déc. 10, 2025 1:39:17 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=fe9643e8, resources={A=2}}
+déc. 10, 2025 1:39:17 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction fe9643e8 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:17 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction fe9643e8 to 10.67.10.6:36482
+déc. 10, 2025 1:39:18 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=93280ed1, resources={A=2}}
+déc. 10, 2025 1:39:18 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 93280ed1 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:18 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 93280ed1 to 10.67.10.6:36482
+déc. 10, 2025 1:39:19 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=35e80c51, resources={A=2}}
+déc. 10, 2025 1:39:19 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 35e80c51 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:19 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 35e80c51 to 10.67.10.6:36482
+déc. 10, 2025 1:39:20 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=1e89aa58, resources={A=2}}
+déc. 10, 2025 1:39:20 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1e89aa58 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:20 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1e89aa58 to 10.67.10.6:36482
+déc. 10, 2025 1:39:21 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=3bfe5cf8, resources={A=2}}
+déc. 10, 2025 1:39:21 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 3bfe5cf8 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:21 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 3bfe5cf8 to 10.67.10.6:36482
+déc. 10, 2025 1:39:22 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=3ee4686e, resources={A=2}}
+déc. 10, 2025 1:39:22 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 3ee4686e from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:22 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 3ee4686e to 10.67.10.6:36482
+déc. 10, 2025 1:39:23 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=2e47681c, resources={A=2}}
+déc. 10, 2025 1:39:23 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 2e47681c from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:23 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 2e47681c to 10.67.10.6:36482
+déc. 10, 2025 1:39:25 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=0d7f23c5, resources={A=2}}
+déc. 10, 2025 1:39:25 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 0d7f23c5 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:25 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 0d7f23c5 to 10.67.10.6:36482
+déc. 10, 2025 1:39:26 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=1254af23, resources={A=2}}
+déc. 10, 2025 1:39:26 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1254af23 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:26 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1254af23 to 10.67.10.6:36482
+déc. 10, 2025 1:39:27 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=e2b05d22, resources={A=2}}
+déc. 10, 2025 1:39:27 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction e2b05d22 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:27 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction e2b05d22 to 10.67.10.6:36482
+déc. 10, 2025 1:39:28 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=d786bc20, resources={A=2}}
+déc. 10, 2025 1:39:28 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction d786bc20 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:28 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction d786bc20 to 10.67.10.6:36482
+déc. 10, 2025 1:39:29 PM Machine$ClientHandler run
+INFO: Received message from 10.67.10.6:36482: PrepareMessage{txId=fd01f9c2, resources={A=2}}
+déc. 10, 2025 1:39:29 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction fd01f9c2 from 10.67.10.6:36482 - Resources: {A=2}
+déc. 10, 2025 1:39:29 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction fd01f9c2 to 10.67.10.6:36482
+déc. 10, 2025 1:39:29 PM Machine$ClientHandler run
+INFO: Client disconnected: 10.67.10.6:36482
+déc. 10, 2025 1:39:38 PM Machine lambda$main$0
+INFO: Shutting down machine...

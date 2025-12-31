@@ -1,0 +1,4372 @@
+{
+  "Scenario 1: Varying Delay": [
+    {
+      "params": {
+        "machines": 2,
+        "executors": 2,
+        "delay": 100,
+        "seed": 10000
+      },
+      "mean_ratio": 0.07667743682477246,
+      "std_ratio": 0.0007068191154300369,
+      "min_ratio": 0.07564453406308512,
+      "max_ratio": 0.07817861519607844,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 10000,
+          "avg_ratio": 0.07564453406308512,
+          "total_transactions": 1054,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 265,
+              "committed": 32,
+              "aborted": 233,
+              "ratio": 0.12075471698113208
+            },
+            {
+              "total": 265,
+              "committed": 32,
+              "aborted": 233,
+              "ratio": 0.12075471698113208
+            },
+            {
+              "total": 262,
+              "committed": 8,
+              "aborted": 254,
+              "ratio": 0.030534351145038167
+            },
+            {
+              "total": 262,
+              "committed": 8,
+              "aborted": 254,
+              "ratio": 0.030534351145038167
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 11000,
+          "avg_ratio": 0.07642395772166766,
+          "total_transactions": 1044,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 262,
+              "committed": 34,
+              "aborted": 228,
+              "ratio": 0.1297709923664122
+            },
+            {
+              "total": 262,
+              "committed": 34,
+              "aborted": 228,
+              "ratio": 0.1297709923664122
+            },
+            {
+              "total": 260,
+              "committed": 6,
+              "aborted": 254,
+              "ratio": 0.023076923076923078
+            },
+            {
+              "total": 260,
+              "committed": 6,
+              "aborted": 254,
+              "ratio": 0.023076923076923078
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 12000,
+          "avg_ratio": 0.07613303614352518,
+          "total_transactions": 1048,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 263,
+              "committed": 34,
+              "aborted": 229,
+              "ratio": 0.12927756653992395
+            },
+            {
+              "total": 263,
+              "committed": 34,
+              "aborted": 229,
+              "ratio": 0.12927756653992395
+            },
+            {
+              "total": 261,
+              "committed": 6,
+              "aborted": 255,
+              "ratio": 0.022988505747126436
+            },
+            {
+              "total": 261,
+              "committed": 6,
+              "aborted": 255,
+              "ratio": 0.022988505747126436
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 13000,
+          "avg_ratio": 0.07658448129624754,
+          "total_transactions": 1046,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 261,
+              "committed": 34,
+              "aborted": 227,
+              "ratio": 0.13026819923371646
+            },
+            {
+              "total": 261,
+              "committed": 34,
+              "aborted": 227,
+              "ratio": 0.13026819923371646
+            },
+            {
+              "total": 262,
+              "committed": 6,
+              "aborted": 256,
+              "ratio": 0.022900763358778626
+            },
+            {
+              "total": 262,
+              "committed": 6,
+              "aborted": 256,
+              "ratio": 0.022900763358778626
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 14000,
+          "avg_ratio": 0.07696762696762698,
+          "total_transactions": 1038,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 260,
+              "committed": 34,
+              "aborted": 226,
+              "ratio": 0.13076923076923078
+            },
+            {
+              "total": 260,
+              "committed": 34,
+              "aborted": 226,
+              "ratio": 0.13076923076923078
+            },
+            {
+              "total": 259,
+              "committed": 6,
+              "aborted": 253,
+              "ratio": 0.023166023166023165
+            },
+            {
+              "total": 259,
+              "committed": 6,
+              "aborted": 253,
+              "ratio": 0.023166023166023165
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 15000,
+          "avg_ratio": 0.07744808925911288,
+          "total_transactions": 1026,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 259,
+              "committed": 34,
+              "aborted": 225,
+              "ratio": 0.13127413127413126
+            },
+            {
+              "total": 259,
+              "committed": 34,
+              "aborted": 225,
+              "ratio": 0.13127413127413126
+            },
+            {
+              "total": 254,
+              "committed": 6,
+              "aborted": 248,
+              "ratio": 0.023622047244094488
+            },
+            {
+              "total": 254,
+              "committed": 6,
+              "aborted": 248,
+              "ratio": 0.023622047244094488
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 16000,
+          "avg_ratio": 0.07701252236135957,
+          "total_transactions": 1036,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 260,
+              "committed": 34,
+              "aborted": 226,
+              "ratio": 0.13076923076923078
+            },
+            {
+              "total": 260,
+              "committed": 34,
+              "aborted": 226,
+              "ratio": 0.13076923076923078
+            },
+            {
+              "total": 258,
+              "committed": 6,
+              "aborted": 252,
+              "ratio": 0.023255813953488372
+            },
+            {
+              "total": 258,
+              "committed": 6,
+              "aborted": 252,
+              "ratio": 0.023255813953488372
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 17000,
+          "avg_ratio": 0.07604562737642584,
+          "total_transactions": 1052,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 263,
+              "committed": 34,
+              "aborted": 229,
+              "ratio": 0.12927756653992395
+            },
+            {
+              "total": 263,
+              "committed": 34,
+              "aborted": 229,
+              "ratio": 0.12927756653992395
+            },
+            {
+              "total": 263,
+              "committed": 6,
+              "aborted": 257,
+              "ratio": 0.022813688212927757
+            },
+            {
+              "total": 263,
+              "committed": 6,
+              "aborted": 257,
+              "ratio": 0.022813688212927757
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 18000,
+          "avg_ratio": 0.07633587786259542,
+          "total_transactions": 1048,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 262,
+              "committed": 32,
+              "aborted": 230,
+              "ratio": 0.12213740458015267
+            },
+            {
+              "total": 262,
+              "committed": 32,
+              "aborted": 230,
+              "ratio": 0.12213740458015267
+            },
+            {
+              "total": 262,
+              "committed": 8,
+              "aborted": 254,
+              "ratio": 0.030534351145038167
+            },
+            {
+              "total": 262,
+              "committed": 8,
+              "aborted": 254,
+              "ratio": 0.030534351145038167
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 100,
+          "seed": 19000,
+          "avg_ratio": 0.07817861519607844,
+          "total_transactions": 1022,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 256,
+              "committed": 33,
+              "aborted": 223,
+              "ratio": 0.12890625
+            },
+            {
+              "total": 256,
+              "committed": 33,
+              "aborted": 223,
+              "ratio": 0.12890625
+            },
+            {
+              "total": 255,
+              "committed": 7,
+              "aborted": 248,
+              "ratio": 0.027450980392156862
+            },
+            {
+              "total": 255,
+              "committed": 7,
+              "aborted": 248,
+              "ratio": 0.027450980392156862
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 2,
+        "executors": 2,
+        "delay": 500,
+        "seed": 20000
+      },
+      "mean_ratio": 0.3379998738985829,
+      "std_ratio": 0.015675726876209658,
+      "min_ratio": 0.3035714285714286,
+      "max_ratio": 0.35744234800838576,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 20000,
+          "avg_ratio": 0.32456140350877194,
+          "total_transactions": 228,
+          "total_committed": 74,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 6,
+              "aborted": 51,
+              "ratio": 0.10526315789473684
+            },
+            {
+              "total": 57,
+              "committed": 6,
+              "aborted": 51,
+              "ratio": 0.10526315789473684
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 21000,
+          "avg_ratio": 0.3519736842105263,
+          "total_transactions": 226,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 33,
+              "aborted": 24,
+              "ratio": 0.5789473684210527
+            },
+            {
+              "total": 57,
+              "committed": 33,
+              "aborted": 24,
+              "ratio": 0.5789473684210527
+            },
+            {
+              "total": 56,
+              "committed": 7,
+              "aborted": 49,
+              "ratio": 0.125
+            },
+            {
+              "total": 56,
+              "committed": 7,
+              "aborted": 49,
+              "ratio": 0.125
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 22000,
+          "avg_ratio": 0.3433583959899749,
+          "total_transactions": 226,
+          "total_committed": 78,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 56,
+              "committed": 8,
+              "aborted": 48,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 56,
+              "committed": 8,
+              "aborted": 48,
+              "ratio": 0.14285714285714285
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 23000,
+          "avg_ratio": 0.32456140350877194,
+          "total_transactions": 228,
+          "total_committed": 74,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 6,
+              "aborted": 51,
+              "ratio": 0.10526315789473684
+            },
+            {
+              "total": 57,
+              "committed": 6,
+              "aborted": 51,
+              "ratio": 0.10526315789473684
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 24000,
+          "avg_ratio": 0.3421052631578947,
+          "total_transactions": 228,
+          "total_committed": 78,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 32,
+              "aborted": 25,
+              "ratio": 0.5614035087719298
+            },
+            {
+              "total": 57,
+              "committed": 32,
+              "aborted": 25,
+              "ratio": 0.5614035087719298
+            },
+            {
+              "total": 57,
+              "committed": 7,
+              "aborted": 50,
+              "ratio": 0.12280701754385964
+            },
+            {
+              "total": 57,
+              "committed": 7,
+              "aborted": 50,
+              "ratio": 0.12280701754385964
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 25000,
+          "avg_ratio": 0.3508771929824561,
+          "total_transactions": 228,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 33,
+              "aborted": 24,
+              "ratio": 0.5789473684210527
+            },
+            {
+              "total": 57,
+              "committed": 33,
+              "aborted": 24,
+              "ratio": 0.5789473684210527
+            },
+            {
+              "total": 57,
+              "committed": 7,
+              "aborted": 50,
+              "ratio": 0.12280701754385964
+            },
+            {
+              "total": 57,
+              "committed": 7,
+              "aborted": 50,
+              "ratio": 0.12280701754385964
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 26000,
+          "avg_ratio": 0.3333333333333333,
+          "total_transactions": 228,
+          "total_committed": 76,
+          "executor_stats": [
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 31,
+              "aborted": 26,
+              "ratio": 0.543859649122807
+            },
+            {
+              "total": 57,
+              "committed": 7,
+              "aborted": 50,
+              "ratio": 0.12280701754385964
+            },
+            {
+              "total": 57,
+              "committed": 7,
+              "aborted": 50,
+              "ratio": 0.12280701754385964
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 27000,
+          "avg_ratio": 0.3035714285714286,
+          "total_transactions": 224,
+          "total_committed": 68,
+          "executor_stats": [
+            {
+              "total": 56,
+              "committed": 28,
+              "aborted": 28,
+              "ratio": 0.5
+            },
+            {
+              "total": 56,
+              "committed": 28,
+              "aborted": 28,
+              "ratio": 0.5
+            },
+            {
+              "total": 56,
+              "committed": 6,
+              "aborted": 50,
+              "ratio": 0.10714285714285714
+            },
+            {
+              "total": 56,
+              "committed": 6,
+              "aborted": 50,
+              "ratio": 0.10714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 28000,
+          "avg_ratio": 0.3482142857142857,
+          "total_transactions": 224,
+          "total_committed": 78,
+          "executor_stats": [
+            {
+              "total": 56,
+              "committed": 32,
+              "aborted": 24,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 56,
+              "committed": 32,
+              "aborted": 24,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 56,
+              "committed": 7,
+              "aborted": 49,
+              "ratio": 0.125
+            },
+            {
+              "total": 56,
+              "committed": 7,
+              "aborted": 49,
+              "ratio": 0.125
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 500,
+          "seed": 29000,
+          "avg_ratio": 0.35744234800838576,
+          "total_transactions": 214,
+          "total_committed": 76,
+          "executor_stats": [
+            {
+              "total": 53,
+              "committed": 32,
+              "aborted": 21,
+              "ratio": 0.6037735849056604
+            },
+            {
+              "total": 53,
+              "committed": 32,
+              "aborted": 21,
+              "ratio": 0.6037735849056604
+            },
+            {
+              "total": 54,
+              "committed": 6,
+              "aborted": 48,
+              "ratio": 0.1111111111111111
+            },
+            {
+              "total": 54,
+              "committed": 6,
+              "aborted": 48,
+              "ratio": 0.1111111111111111
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 2,
+        "executors": 2,
+        "delay": 1000,
+        "seed": 30000
+      },
+      "mean_ratio": 0.430603448275862,
+      "std_ratio": 0.036981766167957064,
+      "min_ratio": 0.35714285714285715,
+      "max_ratio": 0.5,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 30000,
+          "avg_ratio": 0.44642857142857145,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 31000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 32000,
+          "avg_ratio": 0.3928571428571428,
+          "total_transactions": 112,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 33000,
+          "avg_ratio": 0.5,
+          "total_transactions": 116,
+          "total_committed": 58,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 21,
+              "aborted": 8,
+              "ratio": 0.7241379310344828
+            },
+            {
+              "total": 29,
+              "committed": 21,
+              "aborted": 8,
+              "ratio": 0.7241379310344828
+            },
+            {
+              "total": 29,
+              "committed": 8,
+              "aborted": 21,
+              "ratio": 0.27586206896551724
+            },
+            {
+              "total": 29,
+              "committed": 8,
+              "aborted": 21,
+              "ratio": 0.27586206896551724
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 34000,
+          "avg_ratio": 0.43103448275862066,
+          "total_transactions": 116,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 17,
+              "aborted": 12,
+              "ratio": 0.5862068965517241
+            },
+            {
+              "total": 29,
+              "committed": 17,
+              "aborted": 12,
+              "ratio": 0.5862068965517241
+            },
+            {
+              "total": 29,
+              "committed": 8,
+              "aborted": 21,
+              "ratio": 0.27586206896551724
+            },
+            {
+              "total": 29,
+              "committed": 8,
+              "aborted": 21,
+              "ratio": 0.27586206896551724
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 35000,
+          "avg_ratio": 0.46428571428571425,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 36000,
+          "avg_ratio": 0.44642857142857145,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 37000,
+          "avg_ratio": 0.35714285714285715,
+          "total_transactions": 112,
+          "total_committed": 40,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 38000,
+          "avg_ratio": 0.4285714285714285,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 39000,
+          "avg_ratio": 0.42857142857142855,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 2,
+        "executors": 2,
+        "delay": 2000,
+        "seed": 40000
+      },
+      "mean_ratio": 0.6428571428571429,
+      "std_ratio": 0.0658538889806635,
+      "min_ratio": 0.5,
+      "max_ratio": 0.7142857142857143,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 40000,
+          "avg_ratio": 0.7142857142857143,
+          "total_transactions": 56,
+          "total_committed": 40,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 13,
+              "aborted": 1,
+              "ratio": 0.9285714285714286
+            },
+            {
+              "total": 14,
+              "committed": 13,
+              "aborted": 1,
+              "ratio": 0.9285714285714286
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 41000,
+          "avg_ratio": 0.6071428571428572,
+          "total_transactions": 56,
+          "total_committed": 34,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 10,
+              "aborted": 4,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 14,
+              "committed": 10,
+              "aborted": 4,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 42000,
+          "avg_ratio": 0.6785714285714286,
+          "total_transactions": 56,
+          "total_committed": 38,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 8,
+              "aborted": 6,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 14,
+              "committed": 8,
+              "aborted": 6,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 43000,
+          "avg_ratio": 0.6785714285714286,
+          "total_transactions": 56,
+          "total_committed": 38,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 12,
+              "aborted": 2,
+              "ratio": 0.8571428571428571
+            },
+            {
+              "total": 14,
+              "committed": 12,
+              "aborted": 2,
+              "ratio": 0.8571428571428571
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 44000,
+          "avg_ratio": 0.5,
+          "total_transactions": 56,
+          "total_committed": 28,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 9,
+              "aborted": 5,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 14,
+              "committed": 9,
+              "aborted": 5,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 14,
+              "committed": 5,
+              "aborted": 9,
+              "ratio": 0.35714285714285715
+            },
+            {
+              "total": 14,
+              "committed": 5,
+              "aborted": 9,
+              "ratio": 0.35714285714285715
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 45000,
+          "avg_ratio": 0.6785714285714286,
+          "total_transactions": 56,
+          "total_committed": 38,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 8,
+              "aborted": 6,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 14,
+              "committed": 8,
+              "aborted": 6,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 46000,
+          "avg_ratio": 0.6071428571428571,
+          "total_transactions": 56,
+          "total_committed": 34,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 6,
+              "aborted": 8,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 14,
+              "committed": 6,
+              "aborted": 8,
+              "ratio": 0.42857142857142855
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 47000,
+          "avg_ratio": 0.6785714285714286,
+          "total_transactions": 56,
+          "total_committed": 38,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 11,
+              "aborted": 3,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 14,
+              "committed": 8,
+              "aborted": 6,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 14,
+              "committed": 8,
+              "aborted": 6,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 48000,
+          "avg_ratio": 0.7142857142857143,
+          "total_transactions": 56,
+          "total_committed": 40,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 13,
+              "aborted": 1,
+              "ratio": 0.9285714285714286
+            },
+            {
+              "total": 14,
+              "committed": 13,
+              "aborted": 1,
+              "ratio": 0.9285714285714286
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 2000,
+          "seed": 49000,
+          "avg_ratio": 0.5714285714285714,
+          "total_transactions": 56,
+          "total_committed": 32,
+          "executor_stats": [
+            {
+              "total": 14,
+              "committed": 9,
+              "aborted": 5,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 14,
+              "committed": 9,
+              "aborted": 5,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            },
+            {
+              "total": 14,
+              "committed": 7,
+              "aborted": 7,
+              "ratio": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Scenario 2: Varying Executors": [
+    {
+      "params": {
+        "machines": 2,
+        "executors": 1,
+        "delay": 1000,
+        "seed": 50000
+      },
+      "mean_ratio": 0.4198891625615763,
+      "std_ratio": 0.03773525421039308,
+      "min_ratio": 0.3571428571428571,
+      "max_ratio": 0.5,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 50000,
+          "avg_ratio": 0.39285714285714285,
+          "total_transactions": 112,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 9,
+              "aborted": 19,
+              "ratio": 0.32142857142857145
+            },
+            {
+              "total": 28,
+              "committed": 9,
+              "aborted": 19,
+              "ratio": 0.32142857142857145
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 51000,
+          "avg_ratio": 0.3571428571428571,
+          "total_transactions": 112,
+          "total_committed": 40,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 52000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 53000,
+          "avg_ratio": 0.4642857142857143,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 54000,
+          "avg_ratio": 0.3928571428571428,
+          "total_transactions": 112,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 55000,
+          "avg_ratio": 0.43103448275862066,
+          "total_transactions": 116,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 17,
+              "aborted": 12,
+              "ratio": 0.5862068965517241
+            },
+            {
+              "total": 29,
+              "committed": 17,
+              "aborted": 12,
+              "ratio": 0.5862068965517241
+            },
+            {
+              "total": 29,
+              "committed": 8,
+              "aborted": 21,
+              "ratio": 0.27586206896551724
+            },
+            {
+              "total": 29,
+              "committed": 8,
+              "aborted": 21,
+              "ratio": 0.27586206896551724
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 56000,
+          "avg_ratio": 0.5,
+          "total_transactions": 116,
+          "total_committed": 58,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 22,
+              "aborted": 7,
+              "ratio": 0.7586206896551724
+            },
+            {
+              "total": 29,
+              "committed": 22,
+              "aborted": 7,
+              "ratio": 0.7586206896551724
+            },
+            {
+              "total": 29,
+              "committed": 7,
+              "aborted": 22,
+              "ratio": 0.2413793103448276
+            },
+            {
+              "total": 29,
+              "committed": 7,
+              "aborted": 22,
+              "ratio": 0.2413793103448276
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 57000,
+          "avg_ratio": 0.42857142857142855,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 9,
+              "aborted": 19,
+              "ratio": 0.32142857142857145
+            },
+            {
+              "total": 28,
+              "committed": 9,
+              "aborted": 19,
+              "ratio": 0.32142857142857145
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 58000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 1,
+          "delay": 1000,
+          "seed": 59000,
+          "avg_ratio": 0.41071428571428575,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 10,
+              "aborted": 18,
+              "ratio": 0.35714285714285715
+            },
+            {
+              "total": 28,
+              "committed": 10,
+              "aborted": 18,
+              "ratio": 0.35714285714285715
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 2,
+        "executors": 2,
+        "delay": 1000,
+        "seed": 60000
+      },
+      "mean_ratio": 0.41299261083743843,
+      "std_ratio": 0.04042903878192387,
+      "min_ratio": 0.3392857142857143,
+      "max_ratio": 0.4642857142857143,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 60000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 61000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 62000,
+          "avg_ratio": 0.3620689655172414,
+          "total_transactions": 116,
+          "total_committed": 42,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 14,
+              "aborted": 15,
+              "ratio": 0.4827586206896552
+            },
+            {
+              "total": 29,
+              "committed": 14,
+              "aborted": 15,
+              "ratio": 0.4827586206896552
+            },
+            {
+              "total": 29,
+              "committed": 7,
+              "aborted": 22,
+              "ratio": 0.2413793103448276
+            },
+            {
+              "total": 29,
+              "committed": 7,
+              "aborted": 22,
+              "ratio": 0.2413793103448276
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 63000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 64000,
+          "avg_ratio": 0.4642857142857143,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 65000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 66000,
+          "avg_ratio": 0.3928571428571428,
+          "total_transactions": 112,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 67000,
+          "avg_ratio": 0.4642857142857143,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 68000,
+          "avg_ratio": 0.3392857142857143,
+          "total_transactions": 112,
+          "total_committed": 38,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 69000,
+          "avg_ratio": 0.4642857142857143,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 2,
+        "executors": 3,
+        "delay": 1000,
+        "seed": 70000
+      },
+      "mean_ratio": 0.45595238095238094,
+      "std_ratio": 0.023839267136310453,
+      "min_ratio": 0.3928571428571428,
+      "max_ratio": 0.4761904761904761,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 70000,
+          "avg_ratio": 0.4761904761904761,
+          "total_transactions": 168,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 71000,
+          "avg_ratio": 0.3928571428571428,
+          "total_transactions": 168,
+          "total_committed": 66,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 72000,
+          "avg_ratio": 0.4523809523809524,
+          "total_transactions": 168,
+          "total_committed": 76,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 73000,
+          "avg_ratio": 0.46428571428571425,
+          "total_transactions": 168,
+          "total_committed": 78,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 74000,
+          "avg_ratio": 0.4523809523809524,
+          "total_transactions": 168,
+          "total_committed": 76,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 75000,
+          "avg_ratio": 0.4761904761904761,
+          "total_transactions": 168,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 76000,
+          "avg_ratio": 0.46428571428571425,
+          "total_transactions": 168,
+          "total_committed": 78,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 77000,
+          "avg_ratio": 0.46428571428571425,
+          "total_transactions": 168,
+          "total_committed": 78,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 78000,
+          "avg_ratio": 0.4761904761904761,
+          "total_transactions": 168,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 3,
+          "delay": 1000,
+          "seed": 79000,
+          "avg_ratio": 0.44047619047619047,
+          "total_transactions": 168,
+          "total_committed": 74,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 2,
+        "executors": 4,
+        "delay": 1000,
+        "seed": 80000
+      },
+      "mean_ratio": 0.3584656084656085,
+      "std_ratio": 0.003968253968253967,
+      "min_ratio": 0.3571428571428571,
+      "max_ratio": 0.37037037037037035,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 80000,
+          "avg_ratio": 0.35714285714285715,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 10,
+              "aborted": 18,
+              "ratio": 0.35714285714285715
+            },
+            {
+              "total": 28,
+              "committed": 10,
+              "aborted": 18,
+              "ratio": 0.35714285714285715
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 81000,
+          "avg_ratio": 0.3571428571428571,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 82000,
+          "avg_ratio": 0.35714285714285715,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 9,
+              "aborted": 19,
+              "ratio": 0.32142857142857145
+            },
+            {
+              "total": 28,
+              "committed": 9,
+              "aborted": 19,
+              "ratio": 0.32142857142857145
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 83000,
+          "avg_ratio": 0.35714285714285715,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 84000,
+          "avg_ratio": 0.3571428571428571,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 85000,
+          "avg_ratio": 0.37037037037037035,
+          "total_transactions": 216,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 27,
+              "committed": 11,
+              "aborted": 16,
+              "ratio": 0.4074074074074074
+            },
+            {
+              "total": 27,
+              "committed": 11,
+              "aborted": 16,
+              "ratio": 0.4074074074074074
+            },
+            {
+              "total": 27,
+              "committed": 4,
+              "aborted": 23,
+              "ratio": 0.14814814814814814
+            },
+            {
+              "total": 27,
+              "committed": 4,
+              "aborted": 23,
+              "ratio": 0.14814814814814814
+            },
+            {
+              "total": 27,
+              "committed": 12,
+              "aborted": 15,
+              "ratio": 0.4444444444444444
+            },
+            {
+              "total": 27,
+              "committed": 12,
+              "aborted": 15,
+              "ratio": 0.4444444444444444
+            },
+            {
+              "total": 27,
+              "committed": 13,
+              "aborted": 14,
+              "ratio": 0.48148148148148145
+            },
+            {
+              "total": 27,
+              "committed": 13,
+              "aborted": 14,
+              "ratio": 0.48148148148148145
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 86000,
+          "avg_ratio": 0.35714285714285715,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            },
+            {
+              "total": 28,
+              "committed": 13,
+              "aborted": 15,
+              "ratio": 0.4642857142857143
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 87000,
+          "avg_ratio": 0.35714285714285715,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 88000,
+          "avg_ratio": 0.3571428571428571,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 12,
+              "aborted": 16,
+              "ratio": 0.42857142857142855
+            },
+            {
+              "total": 28,
+              "committed": 3,
+              "aborted": 25,
+              "ratio": 0.10714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 3,
+              "aborted": 25,
+              "ratio": 0.10714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 11,
+              "aborted": 17,
+              "ratio": 0.39285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 4,
+          "delay": 1000,
+          "seed": 89000,
+          "avg_ratio": 0.3571428571428571,
+          "total_transactions": 224,
+          "total_committed": 80,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 4,
+              "aborted": 24,
+              "ratio": 0.14285714285714285
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            },
+            {
+              "total": 28,
+              "committed": 14,
+              "aborted": 14,
+              "ratio": 0.5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Scenario 3: Varying Machines": [
+    {
+      "params": {
+        "machines": 2,
+        "executors": 2,
+        "delay": 1000,
+        "seed": 90000
+      },
+      "mean_ratio": 0.42407635467980287,
+      "std_ratio": 0.019317808732690494,
+      "min_ratio": 0.38362068965517243,
+      "max_ratio": 0.4464285714285714,
+      "runs": [
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 90000,
+          "avg_ratio": 0.42857142857142855,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 91000,
+          "avg_ratio": 0.38362068965517243,
+          "total_transactions": 114,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 15,
+              "aborted": 14,
+              "ratio": 0.5172413793103449
+            },
+            {
+              "total": 29,
+              "committed": 15,
+              "aborted": 14,
+              "ratio": 0.5172413793103449
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 92000,
+          "avg_ratio": 0.41071428571428564,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 93000,
+          "avg_ratio": 0.41071428571428564,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 94000,
+          "avg_ratio": 0.41071428571428564,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 95000,
+          "avg_ratio": 0.4464285714285714,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 96000,
+          "avg_ratio": 0.4464285714285714,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 97000,
+          "avg_ratio": 0.4464285714285714,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 98000,
+          "avg_ratio": 0.42857142857142855,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 2,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 99000,
+          "avg_ratio": 0.4285714285714285,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 3,
+        "executors": 2,
+        "delay": 1000,
+        "seed": 100000
+      },
+      "mean_ratio": 0.4649630541871921,
+      "std_ratio": 0.04441140955102217,
+      "min_ratio": 0.39285714285714285,
+      "max_ratio": 0.5535714285714286,
+      "runs": [
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 100000,
+          "avg_ratio": 0.46428571428571425,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 101000,
+          "avg_ratio": 0.5,
+          "total_transactions": 112,
+          "total_committed": 56,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 102000,
+          "avg_ratio": 0.44642857142857145,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 103000,
+          "avg_ratio": 0.39285714285714285,
+          "total_transactions": 112,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            },
+            {
+              "total": 28,
+              "committed": 5,
+              "aborted": 23,
+              "ratio": 0.17857142857142858
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 104000,
+          "avg_ratio": 0.417487684729064,
+          "total_transactions": 114,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 29,
+              "committed": 18,
+              "aborted": 11,
+              "ratio": 0.6206896551724138
+            },
+            {
+              "total": 29,
+              "committed": 18,
+              "aborted": 11,
+              "ratio": 0.6206896551724138
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 105000,
+          "avg_ratio": 0.5,
+          "total_transactions": 112,
+          "total_committed": 56,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 106000,
+          "avg_ratio": 0.4821428571428571,
+          "total_transactions": 112,
+          "total_committed": 54,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 107000,
+          "avg_ratio": 0.5535714285714286,
+          "total_transactions": 112,
+          "total_committed": 62,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 21,
+              "aborted": 7,
+              "ratio": 0.75
+            },
+            {
+              "total": 28,
+              "committed": 10,
+              "aborted": 18,
+              "ratio": 0.35714285714285715
+            },
+            {
+              "total": 28,
+              "committed": 10,
+              "aborted": 18,
+              "ratio": 0.35714285714285715
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 108000,
+          "avg_ratio": 0.4285714285714285,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 3,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 109000,
+          "avg_ratio": 0.46428571428571425,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 20,
+              "aborted": 8,
+              "ratio": 0.7142857142857143
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "params": {
+        "machines": 4,
+        "executors": 2,
+        "delay": 1000,
+        "seed": 110000
+      },
+      "mean_ratio": 0.43203601953601956,
+      "std_ratio": 0.04857212694733812,
+      "min_ratio": 0.37393162393162394,
+      "max_ratio": 0.5357142857142857,
+      "runs": [
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 110000,
+          "avg_ratio": 0.37393162393162394,
+          "total_transactions": 106,
+          "total_committed": 40,
+          "executor_stats": [
+            {
+              "total": 27,
+              "committed": 15,
+              "aborted": 12,
+              "ratio": 0.5555555555555556
+            },
+            {
+              "total": 27,
+              "committed": 15,
+              "aborted": 12,
+              "ratio": 0.5555555555555556
+            },
+            {
+              "total": 26,
+              "committed": 5,
+              "aborted": 21,
+              "ratio": 0.19230769230769232
+            },
+            {
+              "total": 26,
+              "committed": 5,
+              "aborted": 21,
+              "ratio": 0.19230769230769232
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 111000,
+          "avg_ratio": 0.4107142857142857,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 112000,
+          "avg_ratio": 0.5357142857142857,
+          "total_transactions": 112,
+          "total_committed": 60,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 22,
+              "aborted": 6,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 22,
+              "aborted": 6,
+              "ratio": 0.7857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 113000,
+          "avg_ratio": 0.41071428571428564,
+          "total_transactions": 112,
+          "total_committed": 46,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 114000,
+          "avg_ratio": 0.42857142857142855,
+          "total_transactions": 112,
+          "total_committed": 48,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 17,
+              "aborted": 11,
+              "ratio": 0.6071428571428571
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            },
+            {
+              "total": 28,
+              "committed": 7,
+              "aborted": 21,
+              "ratio": 0.25
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 115000,
+          "avg_ratio": 0.4642857142857143,
+          "total_transactions": 112,
+          "total_committed": 52,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 18,
+              "aborted": 10,
+              "ratio": 0.6428571428571429
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 116000,
+          "avg_ratio": 0.3928571428571428,
+          "total_transactions": 112,
+          "total_committed": 44,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 16,
+              "aborted": 12,
+              "ratio": 0.5714285714285714
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 117000,
+          "avg_ratio": 0.4821428571428571,
+          "total_transactions": 112,
+          "total_committed": 54,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            },
+            {
+              "total": 28,
+              "committed": 8,
+              "aborted": 20,
+              "ratio": 0.2857142857142857
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 118000,
+          "avg_ratio": 0.37499999999999994,
+          "total_transactions": 112,
+          "total_committed": 42,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 15,
+              "aborted": 13,
+              "ratio": 0.5357142857142857
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        },
+        {
+          "machines": 4,
+          "executors": 2,
+          "delay": 1000,
+          "seed": 119000,
+          "avg_ratio": 0.4464285714285714,
+          "total_transactions": 112,
+          "total_committed": 50,
+          "executor_stats": [
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 19,
+              "aborted": 9,
+              "ratio": 0.6785714285714286
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            },
+            {
+              "total": 28,
+              "committed": 6,
+              "aborted": 22,
+              "ratio": 0.21428571428571427
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

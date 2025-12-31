@@ -1,0 +1,3602 @@
+déc. 10, 2025 2:00:41 PM Executor <init>
+INFO: Connected to machine: 10.67.10.5:12345
+déc. 10, 2025 2:00:41 PM Executor <init>
+INFO: Connected to machine: 10.67.10.6:12346
+déc. 10, 2025 2:00:41 PM Executor <init>
+INFO: Executor initialized with 1 reactions and 2 machines
+déc. 10, 2025 2:00:41 PM Executor run
+INFO: Executor started
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: === Starting transaction ac5dee75 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: Transaction ac5dee75 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: FOUND C on 10.67.10.5:12345
+déc. 10, 2025 2:00:41 PM Executor commitTransaction
+INFO: Transaction ac5dee75 - Sending COMMIT decision
+déc. 10, 2025 2:00:41 PM Executor commitTransaction
+INFO: Producer machine: 10.67.10.6:12346
+déc. 10, 2025 2:00:41 PM Executor commitTransaction
+INFO: Machine 10.67.10.6:12346 will produce: {B=2}
+déc. 10, 2025 2:00:41 PM Executor commitTransaction
+INFO: Sent COMMIT to 10.67.10.6:12346 (consume: {A=2}, produce: {B=2})
+déc. 10, 2025 2:00:41 PM Executor commitTransaction
+INFO: Sent COMMIT to 10.67.10.5:12345 (consume: {C=3}, produce: {})
+déc. 10, 2025 2:00:41 PM Executor commitTransaction
+INFO: === Transaction ac5dee75 COMMITTED ===
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: === Starting transaction 7f4b68e9 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: Transaction 7f4b68e9 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:41 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: FOUND C on 10.67.10.5:12345
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Transaction 7f4b68e9 - Sending COMMIT decision
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Producer machine: 10.67.10.6:12346
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Machine 10.67.10.6:12346 will produce: {B=2}
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Sent COMMIT to 10.67.10.6:12346 (consume: {A=2}, produce: {B=2})
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Sent COMMIT to 10.67.10.5:12345 (consume: {C=3}, produce: {})
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: === Transaction 7f4b68e9 COMMITTED ===
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: === Starting transaction a3aeeec9 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Transaction a3aeeec9 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: FOUND C on 10.67.10.5:12345
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Transaction a3aeeec9 - Sending COMMIT decision
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Producer machine: 10.67.10.6:12346
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Machine 10.67.10.6:12346 will produce: {B=2}
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Sent COMMIT to 10.67.10.6:12346 (consume: {A=2}, produce: {B=2})
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: Sent COMMIT to 10.67.10.5:12345 (consume: {C=3}, produce: {})
+déc. 10, 2025 2:00:42 PM Executor commitTransaction
+INFO: === Transaction a3aeeec9 COMMITTED ===
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: === Starting transaction 880de84f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Transaction 880de84f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:42 PM Executor executeReaction
+INFO: Transaction 880de84f - Missing resources, aborting...
+déc. 10, 2025 2:00:42 PM Executor abortTransaction
+INFO: Transaction 880de84f - Sending ABORT decision
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: === Transaction 880de84f ABORTED ===
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: === Starting transaction 1b2f39aa for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Transaction 1b2f39aa - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Transaction 1b2f39aa - Missing resources, aborting...
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: Transaction 1b2f39aa - Sending ABORT decision
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: === Transaction 1b2f39aa ABORTED ===
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: === Starting transaction 36766f7b for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Transaction 36766f7b - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:43 PM Executor executeReaction
+INFO: Transaction 36766f7b - Missing resources, aborting...
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: Transaction 36766f7b - Sending ABORT decision
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:43 PM Executor abortTransaction
+INFO: === Transaction 36766f7b ABORTED ===
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: === Starting transaction 542572a9 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Transaction 542572a9 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Transaction 542572a9 - Missing resources, aborting...
+déc. 10, 2025 2:00:44 PM Executor abortTransaction
+INFO: Transaction 542572a9 - Sending ABORT decision
+déc. 10, 2025 2:00:44 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:44 PM Executor abortTransaction
+INFO: === Transaction 542572a9 ABORTED ===
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: === Starting transaction 21eb34c5 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Transaction 21eb34c5 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Transaction 21eb34c5 - Missing resources, aborting...
+déc. 10, 2025 2:00:44 PM Executor abortTransaction
+INFO: Transaction 21eb34c5 - Sending ABORT decision
+déc. 10, 2025 2:00:44 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:44 PM Executor abortTransaction
+INFO: === Transaction 21eb34c5 ABORTED ===
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: === Starting transaction 5cc304b4 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Transaction 5cc304b4 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Transaction 5cc304b4 - Missing resources, aborting...
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: Transaction 5cc304b4 - Sending ABORT decision
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: === Transaction 5cc304b4 ABORTED ===
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: === Starting transaction ed3f8ddb for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Transaction ed3f8ddb - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Transaction ed3f8ddb - Missing resources, aborting...
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: Transaction ed3f8ddb - Sending ABORT decision
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: === Transaction ed3f8ddb ABORTED ===
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: === Starting transaction f8ac9e24 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Transaction f8ac9e24 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:00:45 PM Executor executeReaction
+INFO: Transaction f8ac9e24 - Missing resources, aborting...
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: Transaction f8ac9e24 - Sending ABORT decision
+déc. 10, 2025 2:00:45 PM Executor abortTransaction
+INFO: === Transaction f8ac9e24 ABORTED ===
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: === Starting transaction ac5c1b1a for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Transaction ac5c1b1a - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Transaction ac5c1b1a - Missing resources, aborting...
+déc. 10, 2025 2:00:46 PM Executor abortTransaction
+INFO: Transaction ac5c1b1a - Sending ABORT decision
+déc. 10, 2025 2:00:46 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:46 PM Executor abortTransaction
+INFO: === Transaction ac5c1b1a ABORTED ===
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: === Starting transaction 06420c45 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Transaction 06420c45 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:46 PM Executor executeReaction
+INFO: Transaction 06420c45 - Missing resources, aborting...
+déc. 10, 2025 2:00:46 PM Executor abortTransaction
+INFO: Transaction 06420c45 - Sending ABORT decision
+déc. 10, 2025 2:00:46 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:46 PM Executor abortTransaction
+INFO: === Transaction 06420c45 ABORTED ===
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: === Starting transaction 2766c210 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Transaction 2766c210 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Transaction 2766c210 - Missing resources, aborting...
+déc. 10, 2025 2:00:47 PM Executor abortTransaction
+INFO: Transaction 2766c210 - Sending ABORT decision
+déc. 10, 2025 2:00:47 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:47 PM Executor abortTransaction
+INFO: === Transaction 2766c210 ABORTED ===
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: === Starting transaction 035fd480 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Transaction 035fd480 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Transaction 035fd480 - Missing resources, aborting...
+déc. 10, 2025 2:00:47 PM Executor abortTransaction
+INFO: Transaction 035fd480 - Sending ABORT decision
+déc. 10, 2025 2:00:47 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:47 PM Executor abortTransaction
+INFO: === Transaction 035fd480 ABORTED ===
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: === Starting transaction b63e0b94 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Transaction b63e0b94 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:47 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Transaction b63e0b94 - Missing resources, aborting...
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: Transaction b63e0b94 - Sending ABORT decision
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: === Transaction b63e0b94 ABORTED ===
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: === Starting transaction 3e486567 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Transaction 3e486567 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Transaction 3e486567 - Missing resources, aborting...
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: Transaction 3e486567 - Sending ABORT decision
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: === Transaction 3e486567 ABORTED ===
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: === Starting transaction f1569cfa for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Transaction f1569cfa - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:48 PM Executor executeReaction
+INFO: Transaction f1569cfa - Missing resources, aborting...
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: Transaction f1569cfa - Sending ABORT decision
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:48 PM Executor abortTransaction
+INFO: === Transaction f1569cfa ABORTED ===
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: === Starting transaction a22d5209 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Transaction a22d5209 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Transaction a22d5209 - Missing resources, aborting...
+déc. 10, 2025 2:00:49 PM Executor abortTransaction
+INFO: Transaction a22d5209 - Sending ABORT decision
+déc. 10, 2025 2:00:49 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:49 PM Executor abortTransaction
+INFO: === Transaction a22d5209 ABORTED ===
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: === Starting transaction f0ab6e1d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Transaction f0ab6e1d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Transaction f0ab6e1d - Missing resources, aborting...
+déc. 10, 2025 2:00:49 PM Executor abortTransaction
+INFO: Transaction f0ab6e1d - Sending ABORT decision
+déc. 10, 2025 2:00:49 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:49 PM Executor abortTransaction
+INFO: === Transaction f0ab6e1d ABORTED ===
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: === Starting transaction c6fd35a8 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Transaction c6fd35a8 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:49 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Transaction c6fd35a8 - Missing resources, aborting...
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: Transaction c6fd35a8 - Sending ABORT decision
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: === Transaction c6fd35a8 ABORTED ===
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: === Starting transaction e4484837 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Transaction e4484837 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Transaction e4484837 - Missing resources, aborting...
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: Transaction e4484837 - Sending ABORT decision
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: === Transaction e4484837 ABORTED ===
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: === Starting transaction bb87da10 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Transaction bb87da10 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:50 PM Executor executeReaction
+INFO: Transaction bb87da10 - Missing resources, aborting...
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: Transaction bb87da10 - Sending ABORT decision
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:50 PM Executor abortTransaction
+INFO: === Transaction bb87da10 ABORTED ===
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: === Starting transaction e944a9cd for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Transaction e944a9cd - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Transaction e944a9cd - Missing resources, aborting...
+déc. 10, 2025 2:00:51 PM Executor abortTransaction
+INFO: Transaction e944a9cd - Sending ABORT decision
+déc. 10, 2025 2:00:51 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:51 PM Executor abortTransaction
+INFO: === Transaction e944a9cd ABORTED ===
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: === Starting transaction 68e1c4bd for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Transaction 68e1c4bd - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Transaction 68e1c4bd - Missing resources, aborting...
+déc. 10, 2025 2:00:51 PM Executor abortTransaction
+INFO: Transaction 68e1c4bd - Sending ABORT decision
+déc. 10, 2025 2:00:51 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:51 PM Executor abortTransaction
+INFO: === Transaction 68e1c4bd ABORTED ===
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: === Starting transaction f8264be2 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Transaction f8264be2 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:51 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Transaction f8264be2 - Missing resources, aborting...
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: Transaction f8264be2 - Sending ABORT decision
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: === Transaction f8264be2 ABORTED ===
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: === Starting transaction 24695d56 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Transaction 24695d56 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Transaction 24695d56 - Missing resources, aborting...
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: Transaction 24695d56 - Sending ABORT decision
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: === Transaction 24695d56 ABORTED ===
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: === Starting transaction 1055c132 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Transaction 1055c132 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:52 PM Executor executeReaction
+INFO: Transaction 1055c132 - Missing resources, aborting...
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: Transaction 1055c132 - Sending ABORT decision
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:52 PM Executor abortTransaction
+INFO: === Transaction 1055c132 ABORTED ===
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: === Starting transaction ed686467 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Transaction ed686467 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Transaction ed686467 - Missing resources, aborting...
+déc. 10, 2025 2:00:53 PM Executor abortTransaction
+INFO: Transaction ed686467 - Sending ABORT decision
+déc. 10, 2025 2:00:53 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:53 PM Executor abortTransaction
+INFO: === Transaction ed686467 ABORTED ===
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: === Starting transaction fdd83530 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Transaction fdd83530 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:53 PM Executor executeReaction
+INFO: Transaction fdd83530 - Missing resources, aborting...
+déc. 10, 2025 2:00:53 PM Executor abortTransaction
+INFO: Transaction fdd83530 - Sending ABORT decision
+déc. 10, 2025 2:00:53 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:53 PM Executor abortTransaction
+INFO: === Transaction fdd83530 ABORTED ===
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: === Starting transaction 4f87b4ff for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Transaction 4f87b4ff - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Transaction 4f87b4ff - Missing resources, aborting...
+déc. 10, 2025 2:00:54 PM Executor abortTransaction
+INFO: Transaction 4f87b4ff - Sending ABORT decision
+déc. 10, 2025 2:00:54 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:54 PM Executor abortTransaction
+INFO: === Transaction 4f87b4ff ABORTED ===
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: === Starting transaction 8f4575ab for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Transaction 8f4575ab - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Transaction 8f4575ab - Missing resources, aborting...
+déc. 10, 2025 2:00:54 PM Executor abortTransaction
+INFO: Transaction 8f4575ab - Sending ABORT decision
+déc. 10, 2025 2:00:54 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:54 PM Executor abortTransaction
+INFO: === Transaction 8f4575ab ABORTED ===
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: === Starting transaction d2ed2b90 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Transaction d2ed2b90 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:54 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Transaction d2ed2b90 - Missing resources, aborting...
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: Transaction d2ed2b90 - Sending ABORT decision
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: === Transaction d2ed2b90 ABORTED ===
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: === Starting transaction b7bd1467 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Transaction b7bd1467 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Transaction b7bd1467 - Missing resources, aborting...
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: Transaction b7bd1467 - Sending ABORT decision
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: === Transaction b7bd1467 ABORTED ===
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: === Starting transaction d0fc1d0e for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Transaction d0fc1d0e - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:55 PM Executor executeReaction
+INFO: Transaction d0fc1d0e - Missing resources, aborting...
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: Transaction d0fc1d0e - Sending ABORT decision
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:55 PM Executor abortTransaction
+INFO: === Transaction d0fc1d0e ABORTED ===
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: === Starting transaction 77082236 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Transaction 77082236 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Transaction 77082236 - Missing resources, aborting...
+déc. 10, 2025 2:00:56 PM Executor abortTransaction
+INFO: Transaction 77082236 - Sending ABORT decision
+déc. 10, 2025 2:00:56 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:56 PM Executor abortTransaction
+INFO: === Transaction 77082236 ABORTED ===
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: === Starting transaction b96ab43e for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Transaction b96ab43e - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:56 PM Executor executeReaction
+INFO: Transaction b96ab43e - Missing resources, aborting...
+déc. 10, 2025 2:00:56 PM Executor abortTransaction
+INFO: Transaction b96ab43e - Sending ABORT decision
+déc. 10, 2025 2:00:56 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:56 PM Executor abortTransaction
+INFO: === Transaction b96ab43e ABORTED ===
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: === Starting transaction 1a32d3e8 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Transaction 1a32d3e8 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Transaction 1a32d3e8 - Missing resources, aborting...
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: Transaction 1a32d3e8 - Sending ABORT decision
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: === Transaction 1a32d3e8 ABORTED ===
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: === Starting transaction b1bcd83d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Transaction b1bcd83d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Transaction b1bcd83d - Missing resources, aborting...
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: Transaction b1bcd83d - Sending ABORT decision
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: === Transaction b1bcd83d ABORTED ===
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: === Starting transaction 6dbce507 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Transaction 6dbce507 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:57 PM Executor executeReaction
+INFO: Transaction 6dbce507 - Missing resources, aborting...
+déc. 10, 2025 2:00:57 PM Executor abortTransaction
+INFO: Transaction 6dbce507 - Sending ABORT decision
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: === Transaction 6dbce507 ABORTED ===
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: === Starting transaction ba169fd7 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Transaction ba169fd7 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Transaction ba169fd7 - Missing resources, aborting...
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: Transaction ba169fd7 - Sending ABORT decision
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: === Transaction ba169fd7 ABORTED ===
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: === Starting transaction 8bf9bd69 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Transaction 8bf9bd69 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:58 PM Executor executeReaction
+INFO: Transaction 8bf9bd69 - Missing resources, aborting...
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: Transaction 8bf9bd69 - Sending ABORT decision
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:58 PM Executor abortTransaction
+INFO: === Transaction 8bf9bd69 ABORTED ===
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: === Starting transaction 30e5a552 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Transaction 30e5a552 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Transaction 30e5a552 - Missing resources, aborting...
+déc. 10, 2025 2:00:59 PM Executor abortTransaction
+INFO: Transaction 30e5a552 - Sending ABORT decision
+déc. 10, 2025 2:00:59 PM Executor abortTransaction
+INFO: === Transaction 30e5a552 ABORTED ===
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: === Starting transaction 2240f6c6 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Transaction 2240f6c6 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Transaction 2240f6c6 - Missing resources, aborting...
+déc. 10, 2025 2:00:59 PM Executor abortTransaction
+INFO: Transaction 2240f6c6 - Sending ABORT decision
+déc. 10, 2025 2:00:59 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:00:59 PM Executor abortTransaction
+INFO: === Transaction 2240f6c6 ABORTED ===
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: === Starting transaction 4376b50a for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Transaction 4376b50a - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:00:59 PM Executor executeReaction
+INFO: Transaction 4376b50a - Missing resources, aborting...
+déc. 10, 2025 2:00:59 PM Executor abortTransaction
+INFO: Transaction 4376b50a - Sending ABORT decision
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: === Transaction 4376b50a ABORTED ===
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: === Starting transaction 25f7806d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Transaction 25f7806d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Transaction 25f7806d - Missing resources, aborting...
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: Transaction 25f7806d - Sending ABORT decision
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: === Transaction 25f7806d ABORTED ===
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: === Starting transaction c0bb6cfd for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Transaction c0bb6cfd - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:00 PM Executor executeReaction
+INFO: Transaction c0bb6cfd - Missing resources, aborting...
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: Transaction c0bb6cfd - Sending ABORT decision
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:00 PM Executor abortTransaction
+INFO: === Transaction c0bb6cfd ABORTED ===
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: === Starting transaction 95798352 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Transaction 95798352 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Transaction 95798352 - Missing resources, aborting...
+déc. 10, 2025 2:01:01 PM Executor abortTransaction
+INFO: Transaction 95798352 - Sending ABORT decision
+déc. 10, 2025 2:01:01 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:01 PM Executor abortTransaction
+INFO: === Transaction 95798352 ABORTED ===
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: === Starting transaction f098aa10 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Transaction f098aa10 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Transaction f098aa10 - Missing resources, aborting...
+déc. 10, 2025 2:01:01 PM Executor abortTransaction
+INFO: Transaction f098aa10 - Sending ABORT decision
+déc. 10, 2025 2:01:01 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:01 PM Executor abortTransaction
+INFO: === Transaction f098aa10 ABORTED ===
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: === Starting transaction 3c71c670 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Transaction 3c71c670 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:01 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Transaction 3c71c670 - Missing resources, aborting...
+déc. 10, 2025 2:01:02 PM Executor abortTransaction
+INFO: Transaction 3c71c670 - Sending ABORT decision
+déc. 10, 2025 2:01:02 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:02 PM Executor abortTransaction
+INFO: === Transaction 3c71c670 ABORTED ===
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: === Starting transaction 88aa7454 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Transaction 88aa7454 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Transaction 88aa7454 - Missing resources, aborting...
+déc. 10, 2025 2:01:02 PM Executor abortTransaction
+INFO: Transaction 88aa7454 - Sending ABORT decision
+déc. 10, 2025 2:01:02 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:02 PM Executor abortTransaction
+INFO: === Transaction 88aa7454 ABORTED ===
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: === Starting transaction 31523aba for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Transaction 31523aba - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:02 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Transaction 31523aba - Missing resources, aborting...
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: Transaction 31523aba - Sending ABORT decision
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: === Transaction 31523aba ABORTED ===
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: === Starting transaction f8c3e1e0 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Transaction f8c3e1e0 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Transaction f8c3e1e0 - Missing resources, aborting...
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: Transaction f8c3e1e0 - Sending ABORT decision
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: === Transaction f8c3e1e0 ABORTED ===
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: === Starting transaction d1ce31ab for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Transaction d1ce31ab - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:03 PM Executor executeReaction
+INFO: Transaction d1ce31ab - Missing resources, aborting...
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: Transaction d1ce31ab - Sending ABORT decision
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:03 PM Executor abortTransaction
+INFO: === Transaction d1ce31ab ABORTED ===
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: === Starting transaction f0691b6f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Transaction f0691b6f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Transaction f0691b6f - Missing resources, aborting...
+déc. 10, 2025 2:01:04 PM Executor abortTransaction
+INFO: Transaction f0691b6f - Sending ABORT decision
+déc. 10, 2025 2:01:04 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:04 PM Executor abortTransaction
+INFO: === Transaction f0691b6f ABORTED ===
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: === Starting transaction 3652daad for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Transaction 3652daad - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:04 PM Executor executeReaction
+INFO: Transaction 3652daad - Missing resources, aborting...
+déc. 10, 2025 2:01:04 PM Executor abortTransaction
+INFO: Transaction 3652daad - Sending ABORT decision
+déc. 10, 2025 2:01:04 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:04 PM Executor abortTransaction
+INFO: === Transaction 3652daad ABORTED ===
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: === Starting transaction 08c88280 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Transaction 08c88280 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Transaction 08c88280 - Missing resources, aborting...
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: Transaction 08c88280 - Sending ABORT decision
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: === Transaction 08c88280 ABORTED ===
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: === Starting transaction eb89d43d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Transaction eb89d43d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Transaction eb89d43d - Missing resources, aborting...
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: Transaction eb89d43d - Sending ABORT decision
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: === Transaction eb89d43d ABORTED ===
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: === Starting transaction 5a426fb3 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Transaction 5a426fb3 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:01:05 PM Executor executeReaction
+INFO: Transaction 5a426fb3 - Missing resources, aborting...
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: Transaction 5a426fb3 - Sending ABORT decision
+déc. 10, 2025 2:01:05 PM Executor abortTransaction
+INFO: === Transaction 5a426fb3 ABORTED ===
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: === Starting transaction 23987598 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Transaction 23987598 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Transaction 23987598 - Missing resources, aborting...
+déc. 10, 2025 2:01:06 PM Executor abortTransaction
+INFO: Transaction 23987598 - Sending ABORT decision
+déc. 10, 2025 2:01:06 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:06 PM Executor abortTransaction
+INFO: === Transaction 23987598 ABORTED ===
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: === Starting transaction 0f0766c2 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Transaction 0f0766c2 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Transaction 0f0766c2 - Missing resources, aborting...
+déc. 10, 2025 2:01:06 PM Executor abortTransaction
+INFO: Transaction 0f0766c2 - Sending ABORT decision
+déc. 10, 2025 2:01:06 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:06 PM Executor abortTransaction
+INFO: === Transaction 0f0766c2 ABORTED ===
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: === Starting transaction 3bdba309 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Transaction 3bdba309 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:06 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Transaction 3bdba309 - Missing resources, aborting...
+déc. 10, 2025 2:01:07 PM Executor abortTransaction
+INFO: Transaction 3bdba309 - Sending ABORT decision
+déc. 10, 2025 2:01:07 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:07 PM Executor abortTransaction
+INFO: === Transaction 3bdba309 ABORTED ===
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: === Starting transaction 26462ac2 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Transaction 26462ac2 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Transaction 26462ac2 - Missing resources, aborting...
+déc. 10, 2025 2:01:07 PM Executor abortTransaction
+INFO: Transaction 26462ac2 - Sending ABORT decision
+déc. 10, 2025 2:01:07 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:07 PM Executor abortTransaction
+INFO: === Transaction 26462ac2 ABORTED ===
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: === Starting transaction de447fa3 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Transaction de447fa3 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:07 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Transaction de447fa3 - Missing resources, aborting...
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: Transaction de447fa3 - Sending ABORT decision
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: === Transaction de447fa3 ABORTED ===
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: === Starting transaction 668731d7 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Transaction 668731d7 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Transaction 668731d7 - Missing resources, aborting...
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: Transaction 668731d7 - Sending ABORT decision
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: === Transaction 668731d7 ABORTED ===
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: === Starting transaction 98dd7ba0 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Transaction 98dd7ba0 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:08 PM Executor executeReaction
+INFO: Transaction 98dd7ba0 - Missing resources, aborting...
+déc. 10, 2025 2:01:08 PM Executor abortTransaction
+INFO: Transaction 98dd7ba0 - Sending ABORT decision
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: === Transaction 98dd7ba0 ABORTED ===
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: === Starting transaction e1643b76 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Transaction e1643b76 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Transaction e1643b76 - Missing resources, aborting...
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: Transaction e1643b76 - Sending ABORT decision
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: === Transaction e1643b76 ABORTED ===
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: === Starting transaction 7ffcccee for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Transaction 7ffcccee - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:09 PM Executor executeReaction
+INFO: Transaction 7ffcccee - Missing resources, aborting...
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: Transaction 7ffcccee - Sending ABORT decision
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:09 PM Executor abortTransaction
+INFO: === Transaction 7ffcccee ABORTED ===
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: === Starting transaction fd2e2571 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Transaction fd2e2571 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Transaction fd2e2571 - Missing resources, aborting...
+déc. 10, 2025 2:01:10 PM Executor abortTransaction
+INFO: Transaction fd2e2571 - Sending ABORT decision
+déc. 10, 2025 2:01:10 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:10 PM Executor abortTransaction
+INFO: === Transaction fd2e2571 ABORTED ===
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: === Starting transaction d95ff5b0 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Transaction d95ff5b0 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Transaction d95ff5b0 - Missing resources, aborting...
+déc. 10, 2025 2:01:10 PM Executor abortTransaction
+INFO: Transaction d95ff5b0 - Sending ABORT decision
+déc. 10, 2025 2:01:10 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:10 PM Executor abortTransaction
+INFO: === Transaction d95ff5b0 ABORTED ===
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: === Starting transaction 87d14804 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Transaction 87d14804 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:10 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Transaction 87d14804 - Missing resources, aborting...
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: Transaction 87d14804 - Sending ABORT decision
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: === Transaction 87d14804 ABORTED ===
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: === Starting transaction 9aa7771d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Transaction 9aa7771d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Transaction 9aa7771d - Missing resources, aborting...
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: Transaction 9aa7771d - Sending ABORT decision
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: === Transaction 9aa7771d ABORTED ===
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: === Starting transaction 93d898c2 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Transaction 93d898c2 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:11 PM Executor executeReaction
+INFO: Transaction 93d898c2 - Missing resources, aborting...
+déc. 10, 2025 2:01:11 PM Executor abortTransaction
+INFO: Transaction 93d898c2 - Sending ABORT decision
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: === Transaction 93d898c2 ABORTED ===
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: === Starting transaction bc764757 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Transaction bc764757 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Transaction bc764757 - Missing resources, aborting...
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: Transaction bc764757 - Sending ABORT decision
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: === Transaction bc764757 ABORTED ===
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: === Starting transaction 0a9e6fbf for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Transaction 0a9e6fbf - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:12 PM Executor executeReaction
+INFO: Transaction 0a9e6fbf - Missing resources, aborting...
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: Transaction 0a9e6fbf - Sending ABORT decision
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:12 PM Executor abortTransaction
+INFO: === Transaction 0a9e6fbf ABORTED ===
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: === Starting transaction af5b5699 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Transaction af5b5699 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Transaction af5b5699 - Missing resources, aborting...
+déc. 10, 2025 2:01:13 PM Executor abortTransaction
+INFO: Transaction af5b5699 - Sending ABORT decision
+déc. 10, 2025 2:01:13 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:13 PM Executor abortTransaction
+INFO: === Transaction af5b5699 ABORTED ===
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: === Starting transaction 29aa04a5 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Transaction 29aa04a5 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:13 PM Executor executeReaction
+INFO: Transaction 29aa04a5 - Missing resources, aborting...
+déc. 10, 2025 2:01:13 PM Executor abortTransaction
+INFO: Transaction 29aa04a5 - Sending ABORT decision
+déc. 10, 2025 2:01:13 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:13 PM Executor abortTransaction
+INFO: === Transaction 29aa04a5 ABORTED ===
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: === Starting transaction 99a7739a for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Transaction 99a7739a - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Transaction 99a7739a - Missing resources, aborting...
+déc. 10, 2025 2:01:14 PM Executor abortTransaction
+INFO: Transaction 99a7739a - Sending ABORT decision
+déc. 10, 2025 2:01:14 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:14 PM Executor abortTransaction
+INFO: === Transaction 99a7739a ABORTED ===
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: === Starting transaction 786d1577 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Transaction 786d1577 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Transaction 786d1577 - Missing resources, aborting...
+déc. 10, 2025 2:01:14 PM Executor abortTransaction
+INFO: Transaction 786d1577 - Sending ABORT decision
+déc. 10, 2025 2:01:14 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:14 PM Executor abortTransaction
+INFO: === Transaction 786d1577 ABORTED ===
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: === Starting transaction 169eac53 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Transaction 169eac53 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:14 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Transaction 169eac53 - Missing resources, aborting...
+déc. 10, 2025 2:01:15 PM Executor abortTransaction
+INFO: Transaction 169eac53 - Sending ABORT decision
+déc. 10, 2025 2:01:15 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:15 PM Executor abortTransaction
+INFO: === Transaction 169eac53 ABORTED ===
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: === Starting transaction c4f7bffe for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Transaction c4f7bffe - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Transaction c4f7bffe - Missing resources, aborting...
+déc. 10, 2025 2:01:15 PM Executor abortTransaction
+INFO: Transaction c4f7bffe - Sending ABORT decision
+déc. 10, 2025 2:01:15 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:15 PM Executor abortTransaction
+INFO: === Transaction c4f7bffe ABORTED ===
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: === Starting transaction eb1a164f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Transaction eb1a164f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:15 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Transaction eb1a164f - Missing resources, aborting...
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: Transaction eb1a164f - Sending ABORT decision
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: === Transaction eb1a164f ABORTED ===
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: === Starting transaction 850214f5 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Transaction 850214f5 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Transaction 850214f5 - Missing resources, aborting...
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: Transaction 850214f5 - Sending ABORT decision
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: === Transaction 850214f5 ABORTED ===
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: === Starting transaction 0ac62e6e for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Transaction 0ac62e6e - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:16 PM Executor executeReaction
+INFO: Transaction 0ac62e6e - Missing resources, aborting...
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: Transaction 0ac62e6e - Sending ABORT decision
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:16 PM Executor abortTransaction
+INFO: === Transaction 0ac62e6e ABORTED ===
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: === Starting transaction fc0eb0dd for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Transaction fc0eb0dd - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Transaction fc0eb0dd - Missing resources, aborting...
+déc. 10, 2025 2:01:17 PM Executor abortTransaction
+INFO: Transaction fc0eb0dd - Sending ABORT decision
+déc. 10, 2025 2:01:17 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:17 PM Executor abortTransaction
+INFO: === Transaction fc0eb0dd ABORTED ===
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: === Starting transaction 3754a96f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Transaction 3754a96f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:17 PM Executor executeReaction
+INFO: Transaction 3754a96f - Missing resources, aborting...
+déc. 10, 2025 2:01:17 PM Executor abortTransaction
+INFO: Transaction 3754a96f - Sending ABORT decision
+déc. 10, 2025 2:01:17 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:17 PM Executor abortTransaction
+INFO: === Transaction 3754a96f ABORTED ===
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: === Starting transaction ff1546da for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Transaction ff1546da - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Transaction ff1546da - Missing resources, aborting...
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: Transaction ff1546da - Sending ABORT decision
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: === Transaction ff1546da ABORTED ===
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: === Starting transaction 56ab3fc7 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Transaction 56ab3fc7 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Transaction 56ab3fc7 - Missing resources, aborting...
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: Transaction 56ab3fc7 - Sending ABORT decision
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: === Transaction 56ab3fc7 ABORTED ===
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: === Starting transaction bf34e6de for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Transaction bf34e6de - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:01:18 PM Executor executeReaction
+INFO: Transaction bf34e6de - Missing resources, aborting...
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: Transaction bf34e6de - Sending ABORT decision
+déc. 10, 2025 2:01:18 PM Executor abortTransaction
+INFO: === Transaction bf34e6de ABORTED ===
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: === Starting transaction 620c9e36 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Transaction 620c9e36 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Transaction 620c9e36 - Missing resources, aborting...
+déc. 10, 2025 2:01:19 PM Executor abortTransaction
+INFO: Transaction 620c9e36 - Sending ABORT decision
+déc. 10, 2025 2:01:19 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:19 PM Executor abortTransaction
+INFO: === Transaction 620c9e36 ABORTED ===
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: === Starting transaction 7c89aa32 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Transaction 7c89aa32 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:19 PM Executor executeReaction
+INFO: Transaction 7c89aa32 - Missing resources, aborting...
+déc. 10, 2025 2:01:19 PM Executor abortTransaction
+INFO: Transaction 7c89aa32 - Sending ABORT decision
+déc. 10, 2025 2:01:19 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:19 PM Executor abortTransaction
+INFO: === Transaction 7c89aa32 ABORTED ===
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: === Starting transaction d7445bf5 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Transaction d7445bf5 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Transaction d7445bf5 - Missing resources, aborting...
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: Transaction d7445bf5 - Sending ABORT decision
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: === Transaction d7445bf5 ABORTED ===
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: === Starting transaction 14b7bcf2 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Transaction 14b7bcf2 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Transaction 14b7bcf2 - Missing resources, aborting...
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: Transaction 14b7bcf2 - Sending ABORT decision
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: === Transaction 14b7bcf2 ABORTED ===
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: === Starting transaction 6f75291c for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Transaction 6f75291c - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:20 PM Executor executeReaction
+INFO: Transaction 6f75291c - Missing resources, aborting...
+déc. 10, 2025 2:01:20 PM Executor abortTransaction
+INFO: Transaction 6f75291c - Sending ABORT decision
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: === Transaction 6f75291c ABORTED ===
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: === Starting transaction 6d0e07ce for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Transaction 6d0e07ce - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Transaction 6d0e07ce - Missing resources, aborting...
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: Transaction 6d0e07ce - Sending ABORT decision
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: === Transaction 6d0e07ce ABORTED ===
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: === Starting transaction 95d8504f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Transaction 95d8504f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:21 PM Executor executeReaction
+INFO: Transaction 95d8504f - Missing resources, aborting...
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: Transaction 95d8504f - Sending ABORT decision
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:21 PM Executor abortTransaction
+INFO: === Transaction 95d8504f ABORTED ===
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: === Starting transaction 86ec9b16 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Transaction 86ec9b16 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Transaction 86ec9b16 - Missing resources, aborting...
+déc. 10, 2025 2:01:22 PM Executor abortTransaction
+INFO: Transaction 86ec9b16 - Sending ABORT decision
+déc. 10, 2025 2:01:22 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:22 PM Executor abortTransaction
+INFO: === Transaction 86ec9b16 ABORTED ===
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: === Starting transaction 060ac95b for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Transaction 060ac95b - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Transaction 060ac95b - Missing resources, aborting...
+déc. 10, 2025 2:01:22 PM Executor abortTransaction
+INFO: Transaction 060ac95b - Sending ABORT decision
+déc. 10, 2025 2:01:22 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:22 PM Executor abortTransaction
+INFO: === Transaction 060ac95b ABORTED ===
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: === Starting transaction 75299d02 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Transaction 75299d02 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:22 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Transaction 75299d02 - Missing resources, aborting...
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: Transaction 75299d02 - Sending ABORT decision
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: === Transaction 75299d02 ABORTED ===
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: === Starting transaction 975fa335 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Transaction 975fa335 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Transaction 975fa335 - Missing resources, aborting...
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: Transaction 975fa335 - Sending ABORT decision
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: === Transaction 975fa335 ABORTED ===
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: === Starting transaction 76446a3c for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Transaction 76446a3c - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:23 PM Executor executeReaction
+INFO: Transaction 76446a3c - Missing resources, aborting...
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: Transaction 76446a3c - Sending ABORT decision
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:23 PM Executor abortTransaction
+INFO: === Transaction 76446a3c ABORTED ===
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: === Starting transaction 9d6cb2ee for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Transaction 9d6cb2ee - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Transaction 9d6cb2ee - Missing resources, aborting...
+déc. 10, 2025 2:01:24 PM Executor abortTransaction
+INFO: Transaction 9d6cb2ee - Sending ABORT decision
+déc. 10, 2025 2:01:24 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:24 PM Executor abortTransaction
+INFO: === Transaction 9d6cb2ee ABORTED ===
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: === Starting transaction 18bf08f4 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Transaction 18bf08f4 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Transaction 18bf08f4 - Missing resources, aborting...
+déc. 10, 2025 2:01:24 PM Executor abortTransaction
+INFO: Transaction 18bf08f4 - Sending ABORT decision
+déc. 10, 2025 2:01:24 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:24 PM Executor abortTransaction
+INFO: === Transaction 18bf08f4 ABORTED ===
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: === Starting transaction d2562f3c for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Transaction d2562f3c - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:24 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Transaction d2562f3c - Missing resources, aborting...
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: Transaction d2562f3c - Sending ABORT decision
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: === Transaction d2562f3c ABORTED ===
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: === Starting transaction bd9072fe for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Transaction bd9072fe - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Transaction bd9072fe - Missing resources, aborting...
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: Transaction bd9072fe - Sending ABORT decision
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: === Transaction bd9072fe ABORTED ===
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: === Starting transaction 1097e36f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Transaction 1097e36f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:25 PM Executor executeReaction
+INFO: Transaction 1097e36f - Missing resources, aborting...
+déc. 10, 2025 2:01:25 PM Executor abortTransaction
+INFO: Transaction 1097e36f - Sending ABORT decision
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: === Transaction 1097e36f ABORTED ===
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: === Starting transaction b0d1e1dd for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Transaction b0d1e1dd - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Transaction b0d1e1dd - Missing resources, aborting...
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: Transaction b0d1e1dd - Sending ABORT decision
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: === Transaction b0d1e1dd ABORTED ===
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: === Starting transaction 83a03b19 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Transaction 83a03b19 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:26 PM Executor executeReaction
+INFO: Transaction 83a03b19 - Missing resources, aborting...
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: Transaction 83a03b19 - Sending ABORT decision
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:26 PM Executor abortTransaction
+INFO: === Transaction 83a03b19 ABORTED ===
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: === Starting transaction ff256351 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Transaction ff256351 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Transaction ff256351 - Missing resources, aborting...
+déc. 10, 2025 2:01:27 PM Executor abortTransaction
+INFO: Transaction ff256351 - Sending ABORT decision
+déc. 10, 2025 2:01:27 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:27 PM Executor abortTransaction
+INFO: === Transaction ff256351 ABORTED ===
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: === Starting transaction fdea941d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Transaction fdea941d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Transaction fdea941d - Missing resources, aborting...
+déc. 10, 2025 2:01:27 PM Executor abortTransaction
+INFO: Transaction fdea941d - Sending ABORT decision
+déc. 10, 2025 2:01:27 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:27 PM Executor abortTransaction
+INFO: === Transaction fdea941d ABORTED ===
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: === Starting transaction f9a963f4 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Transaction f9a963f4 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:27 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Transaction f9a963f4 - Missing resources, aborting...
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: Transaction f9a963f4 - Sending ABORT decision
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: === Transaction f9a963f4 ABORTED ===
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: === Starting transaction 002edb35 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Transaction 002edb35 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Transaction 002edb35 - Missing resources, aborting...
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: Transaction 002edb35 - Sending ABORT decision
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: === Transaction 002edb35 ABORTED ===
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: === Starting transaction acdddcc7 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Transaction acdddcc7 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:28 PM Executor executeReaction
+INFO: Transaction acdddcc7 - Missing resources, aborting...
+déc. 10, 2025 2:01:28 PM Executor abortTransaction
+INFO: Transaction acdddcc7 - Sending ABORT decision
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: === Transaction acdddcc7 ABORTED ===
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: === Starting transaction 9a71b9ec for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Transaction 9a71b9ec - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Transaction 9a71b9ec - Missing resources, aborting...
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: Transaction 9a71b9ec - Sending ABORT decision
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: === Transaction 9a71b9ec ABORTED ===
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: === Starting transaction 96cf6b04 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Transaction 96cf6b04 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:29 PM Executor executeReaction
+INFO: Transaction 96cf6b04 - Missing resources, aborting...
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: Transaction 96cf6b04 - Sending ABORT decision
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:29 PM Executor abortTransaction
+INFO: === Transaction 96cf6b04 ABORTED ===
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: === Starting transaction e3fb5a0f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Transaction e3fb5a0f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Transaction e3fb5a0f - Missing resources, aborting...
+déc. 10, 2025 2:01:30 PM Executor abortTransaction
+INFO: Transaction e3fb5a0f - Sending ABORT decision
+déc. 10, 2025 2:01:30 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:30 PM Executor abortTransaction
+INFO: === Transaction e3fb5a0f ABORTED ===
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: === Starting transaction 57da0c0a for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Transaction 57da0c0a - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:30 PM Executor executeReaction
+INFO: Transaction 57da0c0a - Missing resources, aborting...
+déc. 10, 2025 2:01:30 PM Executor abortTransaction
+INFO: Transaction 57da0c0a - Sending ABORT decision
+déc. 10, 2025 2:01:30 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:30 PM Executor abortTransaction
+INFO: === Transaction 57da0c0a ABORTED ===
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: === Starting transaction 8701893e for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Transaction 8701893e - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Transaction 8701893e - Missing resources, aborting...
+déc. 10, 2025 2:01:31 PM Executor abortTransaction
+INFO: Transaction 8701893e - Sending ABORT decision
+déc. 10, 2025 2:01:31 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:31 PM Executor abortTransaction
+INFO: === Transaction 8701893e ABORTED ===
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: === Starting transaction a07ae28d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Transaction a07ae28d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Transaction a07ae28d - Missing resources, aborting...
+déc. 10, 2025 2:01:31 PM Executor abortTransaction
+INFO: Transaction a07ae28d - Sending ABORT decision
+déc. 10, 2025 2:01:31 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:31 PM Executor abortTransaction
+INFO: === Transaction a07ae28d ABORTED ===
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: === Starting transaction 6f9daaa7 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Transaction 6f9daaa7 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:31 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Transaction 6f9daaa7 - Missing resources, aborting...
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: Transaction 6f9daaa7 - Sending ABORT decision
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: === Transaction 6f9daaa7 ABORTED ===
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: === Starting transaction 757378fe for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Transaction 757378fe - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Transaction 757378fe - Missing resources, aborting...
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: Transaction 757378fe - Sending ABORT decision
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: === Transaction 757378fe ABORTED ===
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: === Starting transaction 6bcb038b for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Transaction 6bcb038b - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:32 PM Executor executeReaction
+INFO: Transaction 6bcb038b - Missing resources, aborting...
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: Transaction 6bcb038b - Sending ABORT decision
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:32 PM Executor abortTransaction
+INFO: === Transaction 6bcb038b ABORTED ===
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: === Starting transaction b5c71f4b for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Transaction b5c71f4b - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Transaction b5c71f4b - Missing resources, aborting...
+déc. 10, 2025 2:01:33 PM Executor abortTransaction
+INFO: Transaction b5c71f4b - Sending ABORT decision
+déc. 10, 2025 2:01:33 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:33 PM Executor abortTransaction
+INFO: === Transaction b5c71f4b ABORTED ===
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: === Starting transaction 76d5cd21 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Transaction 76d5cd21 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Transaction 76d5cd21 - Missing resources, aborting...
+déc. 10, 2025 2:01:33 PM Executor abortTransaction
+INFO: Transaction 76d5cd21 - Sending ABORT decision
+déc. 10, 2025 2:01:33 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:33 PM Executor abortTransaction
+INFO: === Transaction 76d5cd21 ABORTED ===
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: === Starting transaction 3a439c31 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Transaction 3a439c31 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:33 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Transaction 3a439c31 - Missing resources, aborting...
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: Transaction 3a439c31 - Sending ABORT decision
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: === Transaction 3a439c31 ABORTED ===
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: === Starting transaction 3e233c37 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Transaction 3e233c37 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Transaction 3e233c37 - Missing resources, aborting...
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: Transaction 3e233c37 - Sending ABORT decision
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: === Transaction 3e233c37 ABORTED ===
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: === Starting transaction c47cc498 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Transaction c47cc498 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:34 PM Executor executeReaction
+INFO: Transaction c47cc498 - Missing resources, aborting...
+déc. 10, 2025 2:01:34 PM Executor abortTransaction
+INFO: Transaction c47cc498 - Sending ABORT decision
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: === Transaction c47cc498 ABORTED ===
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: === Starting transaction 7403413d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Transaction 7403413d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Transaction 7403413d - Missing resources, aborting...
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: Transaction 7403413d - Sending ABORT decision
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: === Transaction 7403413d ABORTED ===
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: === Starting transaction 0b39f43f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Transaction 0b39f43f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:35 PM Executor executeReaction
+INFO: Transaction 0b39f43f - Missing resources, aborting...
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: Transaction 0b39f43f - Sending ABORT decision
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:35 PM Executor abortTransaction
+INFO: === Transaction 0b39f43f ABORTED ===
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: === Starting transaction 8e15e1ad for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Transaction 8e15e1ad - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Transaction 8e15e1ad - Missing resources, aborting...
+déc. 10, 2025 2:01:36 PM Executor abortTransaction
+INFO: Transaction 8e15e1ad - Sending ABORT decision
+déc. 10, 2025 2:01:36 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:36 PM Executor abortTransaction
+INFO: === Transaction 8e15e1ad ABORTED ===
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: === Starting transaction cb87843f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Transaction cb87843f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+WARNING: FAILED to find resource: A on any machine.
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Transaction cb87843f - Missing resources, aborting...
+déc. 10, 2025 2:01:36 PM Executor abortTransaction
+INFO: Transaction cb87843f - Sending ABORT decision
+déc. 10, 2025 2:01:36 PM Executor abortTransaction
+INFO: === Transaction cb87843f ABORTED ===
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: === Starting transaction e15458d2 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Transaction e15458d2 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:36 PM Executor executeReaction
+INFO: Transaction e15458d2 - Missing resources, aborting...
+déc. 10, 2025 2:01:36 PM Executor abortTransaction
+INFO: Transaction e15458d2 - Sending ABORT decision
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: === Transaction e15458d2 ABORTED ===
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: === Starting transaction a3acc8c5 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Transaction a3acc8c5 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Transaction a3acc8c5 - Missing resources, aborting...
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: Transaction a3acc8c5 - Sending ABORT decision
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: === Transaction a3acc8c5 ABORTED ===
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: === Starting transaction ae1d702f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Transaction ae1d702f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:37 PM Executor executeReaction
+INFO: Transaction ae1d702f - Missing resources, aborting...
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: Transaction ae1d702f - Sending ABORT decision
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:37 PM Executor abortTransaction
+INFO: === Transaction ae1d702f ABORTED ===
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: === Starting transaction 49ae7083 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Transaction 49ae7083 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Transaction 49ae7083 - Missing resources, aborting...
+déc. 10, 2025 2:01:38 PM Executor abortTransaction
+INFO: Transaction 49ae7083 - Sending ABORT decision
+déc. 10, 2025 2:01:38 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:38 PM Executor abortTransaction
+INFO: === Transaction 49ae7083 ABORTED ===
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: === Starting transaction 43c55331 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Transaction 43c55331 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Transaction 43c55331 - Missing resources, aborting...
+déc. 10, 2025 2:01:38 PM Executor abortTransaction
+INFO: Transaction 43c55331 - Sending ABORT decision
+déc. 10, 2025 2:01:38 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:38 PM Executor abortTransaction
+INFO: === Transaction 43c55331 ABORTED ===
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: === Starting transaction eb644058 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Transaction eb644058 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:38 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Transaction eb644058 - Missing resources, aborting...
+déc. 10, 2025 2:01:39 PM Executor abortTransaction
+INFO: Transaction eb644058 - Sending ABORT decision
+déc. 10, 2025 2:01:39 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:39 PM Executor abortTransaction
+INFO: === Transaction eb644058 ABORTED ===
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: === Starting transaction 977c8194 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Transaction 977c8194 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Transaction 977c8194 - Missing resources, aborting...
+déc. 10, 2025 2:01:39 PM Executor abortTransaction
+INFO: Transaction 977c8194 - Sending ABORT decision
+déc. 10, 2025 2:01:39 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:39 PM Executor abortTransaction
+INFO: === Transaction 977c8194 ABORTED ===
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: === Starting transaction 1ac9f1b8 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Transaction 1ac9f1b8 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:39 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Transaction 1ac9f1b8 - Missing resources, aborting...
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: Transaction 1ac9f1b8 - Sending ABORT decision
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: === Transaction 1ac9f1b8 ABORTED ===
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: === Starting transaction 5449da67 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Transaction 5449da67 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Transaction 5449da67 - Missing resources, aborting...
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: Transaction 5449da67 - Sending ABORT decision
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: === Transaction 5449da67 ABORTED ===
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: === Starting transaction 533637ff for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Transaction 533637ff - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:40 PM Executor executeReaction
+INFO: Transaction 533637ff - Missing resources, aborting...
+déc. 10, 2025 2:01:40 PM Executor abortTransaction
+INFO: Transaction 533637ff - Sending ABORT decision
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: === Transaction 533637ff ABORTED ===
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: === Starting transaction 5591a26d for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Transaction 5591a26d - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Transaction 5591a26d - Missing resources, aborting...
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: Transaction 5591a26d - Sending ABORT decision
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: === Transaction 5591a26d ABORTED ===
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: === Starting transaction f5e2ebbd for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Transaction f5e2ebbd - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:41 PM Executor executeReaction
+INFO: Transaction f5e2ebbd - Missing resources, aborting...
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: Transaction f5e2ebbd - Sending ABORT decision
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:41 PM Executor abortTransaction
+INFO: === Transaction f5e2ebbd ABORTED ===
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: === Starting transaction 6ba70ed6 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Transaction 6ba70ed6 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Transaction 6ba70ed6 - Missing resources, aborting...
+déc. 10, 2025 2:01:42 PM Executor abortTransaction
+INFO: Transaction 6ba70ed6 - Sending ABORT decision
+déc. 10, 2025 2:01:42 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:42 PM Executor abortTransaction
+INFO: === Transaction 6ba70ed6 ABORTED ===
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: === Starting transaction 0a95be3c for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Transaction 0a95be3c - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:42 PM Executor executeReaction
+INFO: Transaction 0a95be3c - Missing resources, aborting...
+déc. 10, 2025 2:01:42 PM Executor abortTransaction
+INFO: Transaction 0a95be3c - Sending ABORT decision
+déc. 10, 2025 2:01:42 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:42 PM Executor abortTransaction
+INFO: === Transaction 0a95be3c ABORTED ===
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: === Starting transaction 3da8aaca for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Transaction 3da8aaca - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Transaction 3da8aaca - Missing resources, aborting...
+déc. 10, 2025 2:01:43 PM Executor abortTransaction
+INFO: Transaction 3da8aaca - Sending ABORT decision
+déc. 10, 2025 2:01:43 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:43 PM Executor abortTransaction
+INFO: === Transaction 3da8aaca ABORTED ===
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: === Starting transaction 457e8c47 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Transaction 457e8c47 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Transaction 457e8c47 - Missing resources, aborting...
+déc. 10, 2025 2:01:43 PM Executor abortTransaction
+INFO: Transaction 457e8c47 - Sending ABORT decision
+déc. 10, 2025 2:01:43 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:43 PM Executor abortTransaction
+INFO: === Transaction 457e8c47 ABORTED ===
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: === Starting transaction fdce026b for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Transaction fdce026b - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:43 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Transaction fdce026b - Missing resources, aborting...
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: Transaction fdce026b - Sending ABORT decision
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: === Transaction fdce026b ABORTED ===
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: === Starting transaction 021e8b24 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Transaction 021e8b24 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Transaction 021e8b24 - Missing resources, aborting...
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: Transaction 021e8b24 - Sending ABORT decision
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: === Transaction 021e8b24 ABORTED ===
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: === Starting transaction eecd93a9 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Transaction eecd93a9 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:44 PM Executor executeReaction
+INFO: Transaction eecd93a9 - Missing resources, aborting...
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: Transaction eecd93a9 - Sending ABORT decision
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:44 PM Executor abortTransaction
+INFO: === Transaction eecd93a9 ABORTED ===
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: === Starting transaction 8f9adbed for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Transaction 8f9adbed - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Transaction 8f9adbed - Missing resources, aborting...
+déc. 10, 2025 2:01:45 PM Executor abortTransaction
+INFO: Transaction 8f9adbed - Sending ABORT decision
+déc. 10, 2025 2:01:45 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:45 PM Executor abortTransaction
+INFO: === Transaction 8f9adbed ABORTED ===
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: === Starting transaction db8f3dbe for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Transaction db8f3dbe - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:45 PM Executor executeReaction
+INFO: Transaction db8f3dbe - Missing resources, aborting...
+déc. 10, 2025 2:01:45 PM Executor abortTransaction
+INFO: Transaction db8f3dbe - Sending ABORT decision
+déc. 10, 2025 2:01:45 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:45 PM Executor abortTransaction
+INFO: === Transaction db8f3dbe ABORTED ===
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: === Starting transaction 4f426d16 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Transaction 4f426d16 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Transaction 4f426d16 - Missing resources, aborting...
+déc. 10, 2025 2:01:46 PM Executor abortTransaction
+INFO: Transaction 4f426d16 - Sending ABORT decision
+déc. 10, 2025 2:01:46 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:46 PM Executor abortTransaction
+INFO: === Transaction 4f426d16 ABORTED ===
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: === Starting transaction 862857de for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Transaction 862857de - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Transaction 862857de - Missing resources, aborting...
+déc. 10, 2025 2:01:46 PM Executor abortTransaction
+INFO: Transaction 862857de - Sending ABORT decision
+déc. 10, 2025 2:01:46 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:46 PM Executor abortTransaction
+INFO: === Transaction 862857de ABORTED ===
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: === Starting transaction f2bee741 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Transaction f2bee741 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:46 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Transaction f2bee741 - Missing resources, aborting...
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: Transaction f2bee741 - Sending ABORT decision
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: === Transaction f2bee741 ABORTED ===
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: === Starting transaction 2c1317bc for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Transaction 2c1317bc - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Transaction 2c1317bc - Missing resources, aborting...
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: Transaction 2c1317bc - Sending ABORT decision
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: === Transaction 2c1317bc ABORTED ===
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: === Starting transaction 0dbebd67 for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Transaction 0dbebd67 - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:47 PM Executor executeReaction
+INFO: Transaction 0dbebd67 - Missing resources, aborting...
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: Transaction 0dbebd67 - Sending ABORT decision
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:47 PM Executor abortTransaction
+INFO: === Transaction 0dbebd67 ABORTED ===
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: === Starting transaction 9723838e for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Transaction 9723838e - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Searching A on 10.67.10.5:12345...
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.6:12346...
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+WARNING: FAILED to find resource: C on any machine.
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Transaction 9723838e - Missing resources, aborting...
+déc. 10, 2025 2:01:48 PM Executor abortTransaction
+INFO: Transaction 9723838e - Sending ABORT decision
+déc. 10, 2025 2:01:48 PM Executor abortTransaction
+INFO: Sent ABORT to 10.67.10.6:12346
+déc. 10, 2025 2:01:48 PM Executor abortTransaction
+INFO: === Transaction 9723838e ABORTED ===
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: === Starting transaction a0b65a6f for reaction: 2A + 3C -> 2B ===
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Transaction a0b65a6f - PHASE 1: DISCOVERY & PREPARE
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Searching A on 10.67.10.6:12346...
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: FOUND A on 10.67.10.6:12346
+déc. 10, 2025 2:01:48 PM Executor executeReaction
+INFO: Searching C on 10.67.10.5:12345...

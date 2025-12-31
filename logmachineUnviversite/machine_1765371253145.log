@@ -1,0 +1,6 @@
+déc. 10, 2025 1:54:13 PM Machine <init>
+INFO: Machine initialized at 10.67.10.6:12345 with ThreadPool size: 10
+déc. 10, 2025 1:54:13 PM Machine <init>
+INFO: Initial resources: {A=10, B=10}
+déc. 10, 2025 1:54:13 PM Machine start
+INFO: Machine listening on port 12345 (ThreadPool with 10 threads)

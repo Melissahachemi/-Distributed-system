@@ -1,0 +1,8 @@
+déc. 10, 2025 1:53:47 PM Machine <init>
+INFO: Machine initialized at 10.67.10.6:12346 with ThreadPool size: 10
+déc. 10, 2025 1:53:47 PM Machine <init>
+INFO: Initial resources: {C=6}
+déc. 10, 2025 1:53:47 PM Machine start
+INFO: Machine listening on port 12346 (ThreadPool with 10 threads)
+déc. 10, 2025 1:53:52 PM Machine lambda$main$0
+INFO: Shutting down machine...

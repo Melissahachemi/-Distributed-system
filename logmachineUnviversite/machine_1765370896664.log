@@ -1,0 +1,110 @@
+déc. 10, 2025 1:48:16 PM Machine <init>
+INFO: Machine initialized at 10.67.10.6:12346 with ThreadPool size: 10
+déc. 10, 2025 1:48:16 PM Machine <init>
+INFO: Initial resources: {C=6}
+déc. 10, 2025 1:48:16 PM Machine start
+INFO: Machine listening on port 12346 (ThreadPool with 10 threads)
+déc. 10, 2025 1:48:28 PM Machine start
+INFO: Connection accepted from 127.0.0.1:51950
+déc. 10, 2025 1:48:28 PM Machine$ClientHandler run
+INFO: Handling client 127.0.0.1:51950 on thread: pool-1-thread-1
+déc. 10, 2025 1:48:29 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=e1a68a6b, resources={A=2}}
+déc. 10, 2025 1:48:29 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction e1a68a6b from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:29 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction e1a68a6b to 127.0.0.1:51950
+déc. 10, 2025 1:48:29 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=995e91c9, resources={A=2}}
+déc. 10, 2025 1:48:29 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 995e91c9 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:29 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 995e91c9 to 127.0.0.1:51950
+déc. 10, 2025 1:48:30 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=b718f8ba, resources={A=2}}
+déc. 10, 2025 1:48:30 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction b718f8ba from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:30 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction b718f8ba to 127.0.0.1:51950
+déc. 10, 2025 1:48:30 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=2516f152, resources={A=2}}
+déc. 10, 2025 1:48:30 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 2516f152 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:30 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 2516f152 to 127.0.0.1:51950
+déc. 10, 2025 1:48:31 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=1a44669b, resources={A=2}}
+déc. 10, 2025 1:48:31 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1a44669b from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:31 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1a44669b to 127.0.0.1:51950
+déc. 10, 2025 1:48:31 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=5463a103, resources={A=2}}
+déc. 10, 2025 1:48:31 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 5463a103 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:31 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 5463a103 to 127.0.0.1:51950
+déc. 10, 2025 1:48:32 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=467f147f, resources={A=2}}
+déc. 10, 2025 1:48:32 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 467f147f from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:32 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 467f147f to 127.0.0.1:51950
+déc. 10, 2025 1:48:32 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=20c1b7bb, resources={A=2}}
+déc. 10, 2025 1:48:32 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 20c1b7bb from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:32 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 20c1b7bb to 127.0.0.1:51950
+déc. 10, 2025 1:48:33 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=7e8aa688, resources={A=2}}
+déc. 10, 2025 1:48:33 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 7e8aa688 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:33 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 7e8aa688 to 127.0.0.1:51950
+déc. 10, 2025 1:48:34 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=e660f027, resources={A=2}}
+déc. 10, 2025 1:48:34 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction e660f027 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:34 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction e660f027 to 127.0.0.1:51950
+déc. 10, 2025 1:48:34 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=02b15459, resources={A=2}}
+déc. 10, 2025 1:48:34 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 02b15459 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:34 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 02b15459 to 127.0.0.1:51950
+déc. 10, 2025 1:48:35 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=fb64b9c3, resources={A=2}}
+déc. 10, 2025 1:48:35 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction fb64b9c3 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:35 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction fb64b9c3 to 127.0.0.1:51950
+déc. 10, 2025 1:48:35 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=9a755620, resources={A=2}}
+déc. 10, 2025 1:48:35 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 9a755620 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:35 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 9a755620 to 127.0.0.1:51950
+déc. 10, 2025 1:48:36 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=1c8b4a1a, resources={A=2}}
+déc. 10, 2025 1:48:36 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1c8b4a1a from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:36 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1c8b4a1a to 127.0.0.1:51950
+déc. 10, 2025 1:48:36 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=1ba0e8ac, resources={A=2}}
+déc. 10, 2025 1:48:36 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 1ba0e8ac from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:36 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 1ba0e8ac to 127.0.0.1:51950
+déc. 10, 2025 1:48:37 PM Machine$ClientHandler run
+INFO: Received message from 127.0.0.1:51950: PrepareMessage{txId=6e0f64a8, resources={A=2}}
+déc. 10, 2025 1:48:37 PM Machine$ClientHandler handlePrepare
+INFO: PREPARE phase for transaction 6e0f64a8 from 127.0.0.1:51950 - Resources: {A=2}
+déc. 10, 2025 1:48:37 PM Machine$ClientHandler handlePrepare
+INFO: Sent vote NO for transaction 6e0f64a8 to 127.0.0.1:51950
+déc. 10, 2025 1:48:37 PM Machine$ClientHandler run
+INFO: Client disconnected: 127.0.0.1:51950
+déc. 10, 2025 1:48:39 PM Machine lambda$main$0
+INFO: Shutting down machine...
